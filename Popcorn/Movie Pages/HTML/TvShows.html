@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PopCorn Movies</title>
+  <link rel="stylesheet" href="../CSS/TvShows.css">
+  
+  <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="../JS/TvShows.js"></script>
+  <style>
+
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <!-- <img src="./images/logo.png" class=" brand-logo" alt="disney+logo"> -->
+    <p>PopCorn Movies</p>
+    <ul class="nav-links">
+        <li class="nav-items"><a href="">TV</a></li>
+        <li class="nav-items"><a href="">Movie</a></li>
+        <li class="nav-items"><a href="">Songs</a></li>
+    </ul>
+    <form class="d-flex" id="loginFun"></form>
+    <div class="right-container">
+        <input type="text" class="search-box" placeholder="search" id="search-input">>
+        <button class="Subscribe">Search</button>
+    </div>
+
+    <div class="dropdown">
+        <button onclick="myFunction()" class="dropbtn">PROFILE</button>
+        <div id="myDropdown" class="dropdown-content">
+            <a href="myaccount.html">My Account</a>
+            <a href="updatepassword.html">Update Password</a>
+            <a href="#">My Favorite</a>
+            <a href="index.html">Logout</a>
+        </div>
+    </div>
+
+    <script>
+        function myFunction() {
+            document.getElementById("myDropdown").classList.toggle("show");
+        }
+        window.onclick = function (event) {
+            if (!event.target.matches('.dropbtn')) {
+                var dropdowns = document.getElementsByClassName("dropdown-content");
+                var i;
+                for (i = 0; i < dropdowns.length; i++) {
+                    var openDropdown = dropdowns[i];
+                    if (openDropdown.classList.contains('show')) {
+                        openDropdown.classList.remove('show');
+                    }
+                }
+            }
+        }
+    </script>
+    <div class="profile_icon">
+        <label for='picture'>
+            <img src="../images/profile_icon.png">
+        </label>
+        <form action="" style='display: none;'>
+            <input type="file" name="pic" accept=".gif,.jpg,.png,.tif|image/*" id='picture'>
+            <input type="submit">
+        </form>
+    </div>
+</nav>
+
+  <div class="carousel-container">
+    <div class="carousel">
+    </div>
+  </div>
+
+  <!-- <div class="video-card-container">
+     <div class="video-card">
+      <img src="../images/disney.PNG" class="video-card-image" alt="disney logo">
+      <Video src="../videos/disney.mp4" muted loop class="card-video"></Video>
+      <button id="play-btn">Play</button>
+    </div> 
+    <div class="video-card">
+      <img src="../images/pixar.PNG" class="video-card-image" alt="pixer logo">
+      <Video src="../videos/pixar.mp4" muted loop class="card-video"></Video>
+    </div>
+    <div class="video-card">
+      <img src="../images/marvel.PNG" class="video-card-image" alt="marvel logo">
+      <Video src="../videos/marvel.mp4" muted loop class="card-video"></Video>
+    </div>
+    <div class="video-card">
+      <img src="../images/star-wars.PNG" class="video-card-image" alt="Star Wars logo">
+      <Video src="../videos/star-war.mp4" muted loop class="card-video"></Video>
+    </div>
+    <div class="video-card">
+      <img src="../images/geographic.PNG" class="video-card-image" alt="geographic logo">
+      <Video src="../videos/geographic.mp4" muted loop class="card-video"></Video>
+    </div> 
+  </div>  -->
+  <div class="hide" id="search-div"><h1 class="title ">search Shows</h1>
+    <div class="movies-list">
+      <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+      <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+      <div id="card-container1" class="card-container">
+        <!-- class="card-container1" -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Start Plus Shows -->
+  <h1 class="title">Start Plus Shows</h1>
+  <div class="movies-list">
+    <!-- <a href="#"></a> -->
+    <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+    <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+    <div id="cardCont1" class="card-container">
+    </div>
+  </div>
+  </div>
+
+
+  <!-- Zee Tv Shows -->
+  <h1 class="title">Zee TV Shows</h1>
+  <div class="movies-list">
+    <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+    <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+    <div id="cardCont2" class="card-container">
+    </div>
+  </div>
+
+  <!-- Sony Tv Shows -->
+  <h1 class="title">Sony TV Shows</h1>
+  <div class="movies-list">
+    <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+    <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+    <div id="cardCont3" class="card-container">
+    </div>
+  </div>
+
+  <!-- Reality Shows -->
+  <h1 class="title">Reality Shows</h1>
+  <div class="movies-list">
+    <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+    <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+    <div id="cardCont4" class="card-container">
+    </div>
+  </div>
+
+  <!-- Comedy Shows -->
+  <h1 class="title">Comedy Shows</h1>
+  <div class="movies-list">
+    <button class="pre-btn"><img src="../images/pre.png" alt=""></button>
+    <button class="nxt-btn"><img src="../images/nxt.png" alt=""></button>
+    <div id="cardCont5" class="card-container">
+    </div>
+  </div>
+
+  </div>
+
+  <div class="last-footer">
+    <div class="last-footer-texts">
+      <h3>© 2023. All Rights Reserved.</h3>
+    </div>
+  </div>
+
+  <script src="../JS/tvshows_search.js"></script>
+  <script src="../JS/tvshow_script.js" async></script>
+</body>
+
+</html>

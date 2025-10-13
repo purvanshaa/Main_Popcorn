@@ -1,0 +1,344 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #121212;
+    font-family: 'Montserrat', sans-serif;
+}
+.brand-logo{
+    height: 70px;
+}
+.searchBox {
+    position: absolute;
+    top: -2%;
+    left: 50%;
+    transform:  translate(-50%,50%);
+    background: #2f3640;
+    height: 40px;
+    border-radius: 40px;
+    padding: 5px;
+
+}
+.searchBox:hover > .search-btn {
+    width: 240px;
+    padding: 0 6px;
+}
+.searchBox:hover > .Subscribe {
+  background: white;
+  color : #2f3640;
+}
+.Subscribe {
+    color: white;
+    float: right;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2f3640;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+.search-btn {
+    border:none;
+    background: none;
+    outline:none;
+    float:left;
+    padding: 0;
+    color: white;
+    font-size: 16px;
+    transition: 0.4s;
+    line-height: 40px;
+    width: 0px;
+
+}
+
+@media screen and (max-width: 620px) {
+.searchBox:hover > .search-btn {
+    width: 150px;
+    padding: 0 6px;
+}
+}
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0 4%;
+    background: #0c111b;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+  }
+  
+  
+  
+  .nav-links {
+    margin: 10px;
+    display: flex;
+    list-style: none;
+  }
+  
+  .nav-items a {
+    text-decoration: none;
+    margin-left: 20px;
+    text-transform: capitalize;
+    color: #fff;
+    opacity: 0.9;
+  }
+
+
+.main-container {
+    margin-left: 10px;
+    margin-bottom: 100px;
+}
+
+
+#audioPlayer {
+    display: none;
+    
+}
+
+
+.topbar .navbar {
+    display: flex;
+    align-items: center;
+}
+
+.topbar .navbar ul {
+    list-style: none;
+}
+
+.topbar .navbar ul li {
+    display: inline-block;
+    margin: 0px 8px;
+    width: 70px;
+}
+
+.topbar .navbar ul li a {
+    color: #b3b3b3;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.topbar .navbar ul li a:hover {
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.topbar .navbar button {
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 30px;
+    border: 0px;
+    border-radius: 40px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+
+.topbar .navbar button:hover {
+    background-color: #f2f2f2;
+}
+
+.popcorn-playlists {
+    padding: 40px 40px;
+}
+
+.popcorn-playlists h2 {
+    color: #ffffff;
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.popcorn-playlists .list {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+}
+
+.popcorn-playlists .list .item {
+    min-width: 200px;
+    width: 160px;
+    padding: 15px;
+    background-color: #181818;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all ease 0.4s;
+}
+
+.popcorn-playlists .list .item:hover {
+    background-color: #252525;
+}
+.item{
+    position: relative;
+}
+audio::-webkit-media-controls-panel{
+  background-color: lightblue;
+}
+.item img{
+    width: 100%;
+}
+ audio  {
+    width: 200px;
+    height: 35px;
+    color: red;
+    justify-content: center;
+ }
+    
+.popcorn-playlists .list .item img {
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.popcorn-playlists .list .item .play {
+    position: relative;
+    
+    
+}
+
+.popcorn-playlists .list .item .play  {
+    position: absolute;
+    right: 10px;
+    top: -60px;
+    padding: 18px;
+    /* background-color: #1db954; */
+    border-radius: 100%;
+    opacity: 0;
+    transition: all ease 0.4s;
+}
+
+.popcorn-playlists .list .item:hover .play {
+    opacity: 1;
+    transform: translateY(-20px);
+}
+
+.popcorn-playlists .list .item h4 {
+    color: #ffffff;
+    font-size: 14px;
+    margin-bottom: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.popcorn-playlists .list .item p {
+    color: #989898;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 500;
+}
+
+.popcorn-playlists hr {
+    margin: 70px 0px 0px;
+    border-color: #636363;
+}
+
+
+
+.preview button {
+    background-color: #ffffff;
+    color: #000000;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 14px 30px;
+    border: 0px;
+    border-radius: 40px;
+    cursor: pointer;
+}
+.watchlist-btn {
+    position: relative;
+    width: 100%;
+    text-transform: capitalize;
+    background: none;
+    border: none;
+    font-weight: 500;
+    text-align: right;
+    color: rgba(255, 255, 255, 0.5);
+    margin: 5px 0;
+    cursor: pointer;
+    padding: 10px 5px;
+    border-radius: 5px;
+  }
+
+  
+  .watchlist-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -5px;
+    height: 35px;
+    width: 35px;
+    background-image: url(images/add.png);
+    background-size: cover;
+    transform: scale(0.4);
+  }
+  
+  .watchlist-btn:hover {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.1);
+  }
+  .watchlist-btn {
+    font-size: 10px;
+  }
+  
+  .pre-btn,
+.nxt-btn {
+  position: absolute;
+  top: 0;
+  /* width: 5%; */
+  width: 50px;
+  height: 100%;
+  z-index: 2;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  transition: 0.5s;
+}
+
+.pre-btn {
+  left: 0;
+  background: linear-gradient(to right, #0c111b 0%, #0c111b00);
+}
+
+.nxt-btn {
+  right: 0;
+  background: linear-gradient(to left, #0c111b 0%, #0c111b00);
+}
+
+.pre-btn img,
+.nxt-btn img {
+  width: 15px;
+  height: 20px;
+  opacity: 0;
+}
+
+.pre-btn:hover img,
+.nxt-btn:hover img {
+  opacity: 1;
+}
+
+.pre-btn:hover,
+.nxt-btn:hover {
+  background: linear-gradient(to left, #0c111b 0%, #0c111b80);
+}
+
+.pre-btn:active,
+.nxt-btn:active {
+  background: linear-gradient(to left, #0c111b 0%, #0c111b80);
+}
+
+.pre-btn:active img,
+.nxt-btn:active img {
+  opacity: 1;
+}

@@ -1,0 +1,82 @@
+{
+  "songs": [
+    {
+      "name":"RapCaviar",
+      "image":"./images/RapCaviar.jpg",
+      "audioPath":"images/1.mp3"
+      
+    },
+    {
+      "name":"Today's Top Hits",
+      "image":"./images/Today's Top Hits.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"All out 2010s",
+      "image":"./images/All Out 2010s.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Rock Classics",
+      "image":"./images/Rock Classics.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Chill Hits",
+      "image":"./images/Chill Hits.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Viva Latino",
+      "image":"./images/Viva Latino.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"All out 2010s",
+      "image":"./images/All Out 2010s.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Today's Top Hits",
+      "image":"./images/Today's Top Hits.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Viva Latino",
+      "image":"./images/Viva Latino.jpg",
+      "audioPath":"images/1.mp3"
+    }
+  ],
+  "Focus": [
+    
+    {
+      "name":"Peaceful Piano",
+      "image":"./images/Peaceful Piano.jpg",
+      "audioPath":"images/1.mp3"
+    },
+     
+    {
+      "name":"Deep Focus",
+      "image":"./images/Deep Focus.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Instrumental Study",
+      "image":"./images/Instrumental Study.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Focus Flow",
+      "image":"./images/Focus Flow.jpg",
+      "audioPath":"images/1.mp3"
+    },
+    {
+      "name":"Beats to think to",
+      "image":"./images/Beats to think to.jpg",
+      "audioPath":"images/1.mp3"
+    }
+    
+  
+  ]
+  
+}

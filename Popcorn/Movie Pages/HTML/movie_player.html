@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PopCorn Movies</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://unpkg.com/video.js/dist/video-js.css" />
+    <link href="https://unpkg.com/@videojs/themes@1/dist/city/index.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../CSS/movie_player.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://unpkg.com/video.js/dist/video.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- <img src="./images/logo.png" class=" brand-logo" alt="disney+logo"> -->
+        <p>PopCorn Movies</p>
+        <ul class="nav-links">
+            <li class="nav-items"><a href="">TV Shows</a></li>
+            <li class="nav-items"><a href="">Movies</a></li>
+            <li class="nav-items"><a href="">Music</a></li>
+        </ul>
+
+        <div class="right-container">
+            <input type="text" id="searchInput" class="search-box" placeholder="search">
+            <button class="Subscribe">Search</button>
+            <a href="#" class="login-btn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- <video id="myvideo" controls></video> -->
+        <div id="image-container" class="img-container">
+        </div>
+        
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2 id="modal-title">Movie Title</h2>
+                <div class="video-container">
+                    <video id="modal-video" class="video-js vjs-theme-city vjs-big-play-centered" controls>
+                    </video>
+                </div>
+                <!-- <div class="modal-info">
+                    <h3>Details</h3>
+                    <p>Year: <span id="modal-year">2023</span></p>
+                    <p>Director: <span id="modal-director">Director Name</span></p>
+                    <p>Actors: <span id="modal-actors">Actor 1, Actor 2</span></p>
+                </div> -->
+            </div>
+        </div>
+
+        <div class="desc-container">
+            <p id="desc-container-title" style="font-size: x-large;"></p>
+            <p id="desc-container-desc"></p>
+
+            <div class="input-container">
+                <button class="btn btn-primary" id="wishlist-btn">Add to wishlist</button>
+                <div class="rating-container">
+                    <div class="stars" data-rating="0">
+                        <span class="star" data-value="1">&#9733;</span>
+                        <span class="star" data-value="2">&#9733;</span>
+                        <span class="star" data-value="3">&#9733;</span>
+                        <span class="star" data-value="4">&#9733;</span>
+                        <span class="star" data-value="5">&#9733;</span>
+                    </div>
+                    <p id="message"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- <script src="../JS/script.js" async></script> -->
+    <script src="../JS/movie_player.js"></script>
+    <script src="../JS/moviesFavourite.js"></script>
+    <script>
+        function closeModal() {
+        $("#modal").fadeOut();
+    }
+    </script>
+</body>
+</html>

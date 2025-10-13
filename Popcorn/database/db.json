@@ -1,0 +1,1624 @@
+{
+  "registerUser": [
+    {
+      "fname": "Riddhi Magdum",
+      "password": "riddhi@123455",
+      "mobile": "0123456789",
+      "email": "riddhi@gmail.com",
+      "id": 1
+    },
+    {
+      "fname": "purvansha annapurne",
+      "password": "purvansha@123",
+      "mobile": "1234567680",
+      "email": "purvansha@gmail.com",
+      "id": 2
+    },
+    {
+      "fname": "Prayash Bhoyar",
+      "password": "prayash@123",
+      "mobile": "1234567894",
+      "email": "prayash@gmail.com",
+      "id": 3
+    },
+    {
+      "fname": "Neha Patil",
+      "password": "neha@123",
+      "mobile": "1234567891",
+      "email": "neha@gmail.com",
+      "id": 4
+    }
+  ],
+  "wishlist": [
+    {
+      "productName": "Thor Ragnarok",
+      "image": "images/poster 5.png",
+      "itemId": "9",
+      "id": 19
+    },
+    {
+      "productName": "Pirates of the Caribbean",
+      "image": "images/poster 7.png",
+      "itemId": "11",
+      "id": 21
+    },
+    {
+      "productName": "Mulan movie action",
+      "image": "images/poster 2.png",
+      "itemId": "6",
+      "id": 23
+    }
+  ],
+  "Songwishlist": [
+    {
+      "name": "Focus Flow",
+      "image": "Music player/images/Focus Flow.jpg",
+      "itemId": "1",
+      "audioPath": "images/1.mp3",
+      "id": 1
+    }
+  ],
+  "MovieWishlist": [
+    {
+      "show_name": "Golmaal Again!!",
+      "show_image": "Movie Pages/New Images/comedy movies/img2.jfif",
+      "show_id": 312,
+      "user_id": 1,
+      "id": 1
+    },
+    {
+      "show_name": "Golmaal Again!!",
+      "show_image": "Movie Pages/New Images/comedy movies/img2.jfif",
+      "show_id": 312,
+      "user_id": 1,
+      "id": 2
+    }
+  ],
+  "data": [
+    {
+      "productName": "WandaVision",
+      "category": "WandaVision Movie action ",
+      "image": "./images/slider 3.PNG",
+      "link": "../homeVideo/index.html",
+      "id": 1
+    },
+    {
+      "productName": "Raya and the Last Dragon",
+      "category": "Raya and the Last Dragon Movie animated",
+      "image": "./images/slider 4.PNG",
+      "link": "../homeVideo/index.html",
+      "id": 2
+    },
+    {
+      "productName": "Luca",
+      "category": "Luca Movie animated",
+      "image": "images/poster 10.png",
+      "link": "../homeVideo/index.html",
+      "id": 3
+    },
+    {
+      "productName": "Loki",
+      "category": "Loki Movie action",
+      "image": "images/poster 1.png",
+      "link": "../homeVideo/index.html",
+      "id": 4
+    },
+    {
+      "productName": "Raya and the Last Dragon",
+      "category": "Raya and the Last Dragon Movie animated",
+      "image": "images/poster 9.png",
+      "link": "../homeVideo/index.html",
+      "id": 5
+    },
+    {
+      "productName": "Mulan movie action",
+      "category": " Mulan: Courage, Honor, Warrior's Journey",
+      "image": "images/poster 2.png",
+      "link": "../homeVideo/index.html",
+      "id": 6
+    },
+    {
+      "productName": "The Falcon and the Winter Soldier",
+      "category": "The Falcon and the Winter Soldier",
+      "image": "images/poster 3.png",
+      "link": "../homeVideo/index.html",
+      "id": 7
+    },
+    {
+      "productName": "Avenger End Game",
+      "category": "Avenger End Game Superheroes ",
+      "image": "images/poster 4.png",
+      "link": "../homeVideo/index.html",
+      "id": 8
+    },
+    {
+      "productName": "Thor Ragnarok",
+      "category": "Thor Ragnarok Superheroes unite to battle villains",
+      "image": "images/poster 5.png",
+      "link": "../homeVideo/index.html",
+      "id": 9
+    },
+    {
+      "productName": "Avenger",
+      "category": "Avenger Superheroes unite to battle villains",
+      "image": "images/poster 6.png",
+      "link": "../homeVideo/index.html",
+      "id": 10
+    },
+    {
+      "productName": "Pirates of the Caribbean",
+      "category": "Pirates of the Caribbean Superheroes unite to battle villains",
+      "image": "images/poster 7.png",
+      "link": "../homeVideo/index.html",
+      "id": 11
+    },
+    {
+      "productName": "Soul",
+      "category": "Soul Superheroes unite to battle villains",
+      "image": "images/poster 8.png",
+      "link": "../homeVideo/index.html",
+      "id": 12
+    }
+  ],
+  "Populardata": [
+    {
+      "productName": "Raya and the Last Dragon",
+      "category": "Raya and the Last Dragon Movie animated",
+      "image": "images/poster 9.png",
+      "link": "../homeVideo/index.html",
+      "id": 2
+    },
+    {
+      "productName": "Luca",
+      "category": "Luca Movie animated",
+      "image": "images/poster 10.png",
+      "link": "../homeVideo/index.html",
+      "id": 3
+    },
+    {
+      "productName": "Loki",
+      "category": "Loki Movie action",
+      "image": "images/poster 1.png",
+      "link": "../homeVideo/index.html",
+      "id": 4
+    },
+    {
+      "productName": "Raya and the Last Dragon",
+      "category": "Raya and the Last Dragon Movie animated",
+      "image": "images/poster 9.png",
+      "link": "../homeVideo/index.html",
+      "id": 5
+    },
+    {
+      "productName": "Mulan movie action",
+      "category": " Mulan: Courage, Honor, Warrior's Journey",
+      "image": "images/poster 2.png",
+      "link": "../homeVideo/index.html",
+      "id": 6
+    },
+    {
+      "productName": "The Falcon and the Winter Soldier",
+      "category": "The Falcon and the Winter Soldier",
+      "image": "images/poster 3.png",
+      "link": "../homeVideo/index.html",
+      "id": 7
+    },
+    {
+      "productName": "Avenger End Game",
+      "category": "Avenger End Game Superheroes unite to battle villains",
+      "image": "images/poster 4.png",
+      "link": "../homeVideo/index.html",
+      "id": 8
+    },
+    {
+      "productName": "Thor Ragnarok",
+      "category": "Thor Ragnarok Superheroes unite to battle villains",
+      "image": "images/poster 5.png",
+      "link": "../homeVideo/index.html",
+      "id": 9
+    },
+    {
+      "productName": "Avenger",
+      "category": "Avenger Superheroes unite to battle villains",
+      "image": "images/poster 6.png",
+      "link": "../homeVideo/index.html",
+      "id": 10
+    },
+    {
+      "productName": "Pirates of the Caribbean",
+      "category": "Pirates of the Caribbean Superheroes unite to battle villains",
+      "image": "images/poster 7.png",
+      "link": "../homeVideo/index.html",
+      "id": 11
+    },
+    {
+      "productName": "Soul",
+      "category": "Soul Superheroes unite to battle villains",
+      "image": "images/poster 8.png",
+      "link": "../homeVideo/index.html",
+      "id": 12
+    }
+  ],
+  "songs": [
+    {
+      "name": "RapCaviar",
+      "image": "./images/RapCaviar.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 1
+    },
+    {
+      "name": "Today's Top Hits",
+      "image": "./images/Today's Top Hits.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 2
+    },
+    {
+      "name": "All out 2010s",
+      "image": "./images/All Out 2010s.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 3
+    },
+    {
+      "name": "Rock Classics",
+      "image": "./images/Rock Classics.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 4
+    },
+    {
+      "name": "Chill Hits",
+      "image": "./images/Chill Hits.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 5
+    },
+    {
+      "name": "Viva Latino",
+      "image": "./images/Viva Latino.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 6
+    },
+    {
+      "name": "All out 2010s",
+      "image": "./images/All Out 2010s.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 7
+    },
+    {
+      "name": "Today's Top Hits",
+      "image": "./images/Today's Top Hits.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 8
+    },
+    {
+      "name": "Viva Latino",
+      "image": "./images/Viva Latino.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 9
+    }
+  ],
+  "Focus": [
+    {
+      "name": "Peaceful Piano",
+      "image": "./images/Peaceful Piano.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 1
+    },
+    {
+      "name": "Deep Focus",
+      "image": "./images/Deep Focus.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 2
+    },
+    {
+      "name": "Instrumental Study",
+      "image": "./images/Instrumental Study.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 3
+    },
+    {
+      "name": "Focus Flow",
+      "image": "./images/Focus Flow.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 4
+    },
+    {
+      "name": "Beats to think to",
+      "image": "./images/Beats to think to.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 5
+    },
+    {
+      "name": "Deep Focus",
+      "image": "./images/Deep Focus.jpg",
+      "audioPath": "images/1.mp3",
+      "id": 6
+    }
+  ],
+  "tvshows": {
+    "starplus_shows": [
+      {
+        "id": 211,
+        "category": "tvshows",
+        "name": "Anupama",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows starplusshows Anupama",
+        "image": "../New Images/starplus/img1.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 212,
+        "category": "tvshows",
+        "name": "Ghum Hai Kisikey Pyaar Mein",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows starplusshows Ghum Hai Kisikey Pyaar Mein",
+        "image": "../New Images/starplus/img2.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 213,
+        "category": "tvshows",
+        "name": "Teri Meri Dooriyan",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows starplusshows Teri Meri Dooriyan",
+        "image": "../New Images/starplus/img3.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 214,
+        "category": "tvshows",
+        "name": "Kasturi",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows starplusshows Kasturi",
+        "image": "../New Images/starplus/img4.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 215,
+        "category": "tvshows",
+        "name": "Baatein kuchh ankahee si",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows starplusshows Baatein kuchh ankahee si",
+        "image": "../New Images/starplus/img5.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      }
+    ],
+    "zeetv_shows": [
+      {
+        "id": 221,
+        "category": "tvshows",
+        "name": "Radha Mohan",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows zeetvshows Radha Mohan",
+        "image": "../New Images/zee tv/img1.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 222,
+        "category": "tvshows",
+        "name": "Maitri",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows zeetvshows Maitri",
+        "image": "../New Images/zee tv/img2.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 223,
+        "category": "tvshows",
+        "name": "Tujhse Hai Raabta",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows zeetvshows Tujhse Hai Raabta",
+        "image": "../New Images/zee tv/img3.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 224,
+        "category": "tvshows",
+        "name": "Meet",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows zeetvshows Meet",
+        "image": "../New Images/zee tv/img4.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 225,
+        "category": "tvshows",
+        "name": "Teri Meri Ikk Jindri",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows zeetvshows Teri Meri Ikk Jindri",
+        "image": "../New Images/zee tv/img5.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      }
+    ],
+    "sonytv_shows": [
+      {
+        "id": 231,
+        "category": "tvshows",
+        "name": "Bade Acche Lagte Hai",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows sonytvshows Bade Acche Lagte Hai",
+        "image": "../New Images/sony tv/img1.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 232,
+        "category": "tvshows",
+        "name": "Adaalat",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows sonytvshows Adaalat",
+        "image": "../New Images/sony tv/img2.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 233,
+        "category": "tvshows",
+        "name": "CID",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows sonytvshows CID",
+        "image": "../New Images/sony tv/img3.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 234,
+        "category": "tvshows",
+        "name": "Mere Sai",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows sonytvshows Mere Sai",
+        "image": "../New Images/sony tv/img4.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 235,
+        "category": "tvshows",
+        "name": "Dabangi",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows sonytvshows Dabangi",
+        "image": "../New Images/sony tv/img5.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      }
+    ],
+    "reality_shows": [
+      {
+        "id": 241,
+        "category": "tvshows",
+        "name": "Dance+",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows realityshows Dance+",
+        "image": "../New Images/reality show/img1.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 242,
+        "category": "tvshows",
+        "name": "Indian Idol",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows realityshows Indian Idol",
+        "image": "../New Images/reality show/img2.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 243,
+        "category": "tvshows",
+        "name": "Khatron Ke Khiladi",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows realityshows Khatron Ke Khiladi",
+        "image": "../New Images/reality show/img3.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 244,
+        "category": "tvshows",
+        "name": "Kon Banega Crorepati",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows realityshows Kon Banega Crorepati",
+        "image": "../New Images/reality show/img4.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 245,
+        "category": "tvshows",
+        "name": "Dance India Dance",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows realityshows Dance India Dance",
+        "image": "../New Images/reality show/img5.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      }
+    ],
+    "comedy_shows": [
+      {
+        "id": 251,
+        "category": "tvshows",
+        "name": "The Kapil Sharma Show",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows comedyshows The Kapil Sharma Show",
+        "image": "../New Images/comedy/img1.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 252,
+        "category": "tvshows",
+        "name": "Maharashtrachi Hasya Jatra",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows comedyshows Maharashtrachi Hasya Jatra",
+        "image": "../New Images/comedy/img2.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 253,
+        "category": "tvshows",
+        "name": "Taarak Mehta Ka Oolta Chashma",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows comedyshows Taarak Mehta Ka Oolta Chashma",
+        "image": "../New Images/comedy/img3.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 254,
+        "category": "tvshows",
+        "name": "Comedy Circus",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows comedyshows Comedy Circus",
+        "image": "../New Images/comedy/img4.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      },
+      {
+        "id": 255,
+        "category": "tvshows",
+        "name": "FIR",
+        "description": "Bhuj: The Pride of India is a 2021",
+        "searchCategory": "tvshows comedyshows FIR",
+        "image": "../New Images/comedy/img5.jfif",
+        "video": [
+          {
+            "video_id": 0,
+            "path": "../videos/disney.mp4",
+            "date": "22 Dec 2023"
+          },
+          {
+            "video_id": 1,
+            "path": "../videos/marvel.mp4",
+            "date": "23 Dec 2023"
+          },
+          {
+            "video_id": 2,
+            "path": "../videos/geographic.mp4",
+            "date": "24 Dec 2023"
+          },
+          {
+            "video_id": 3,
+            "path": "../videos/pixar.mp4",
+            "date": "25 Dec 2023"
+          },
+          {
+            "video_id": 4,
+            "path": "../videos/star-way.mp4",
+            "date": "26 Dec 2023"
+          },
+          {
+            "video_id": 5,
+            "path": "../videos/star-way.mp4",
+            "date": "27 Dec 2023"
+          }
+        ]
+      }
+    ]
+  },
+  "movies": {
+    "comedy_movies": [
+      {
+        "id": 311,
+        "category": "movies",
+        "name": "Total Dhamaal",
+        "searchCategory": "movies comedymovies Total Dhamaal",
+        "image": "../New Images/comedy movies/img1.jfif",
+        "video": "../videos/disney.mp4",
+        "description": "Bhuj: The Pride of India is a 2021 Indian Hindi-language war film directed by Abhishek Dudhaiya. Set during the Indo-Pakistani War of 1971"
+      },
+      {
+        "id": 312,
+        "category": "movies",
+        "name": "Golmaal Again!!",
+        "searchCategory": "movies comedymovies Golmaal Again!!",
+        "image": "../New Images/comedy movies/img2.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 313,
+        "category": "movies",
+        "name": "Welcome",
+        "searchCategory": "movies comedymovies Welcome",
+        "image": "../New Images/comedy movies/img3.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 314,
+        "category": "movies",
+        "name": "Phir Hera Pheri",
+        "searchCategory": "movies comedymovies Phir Hera Pheri",
+        "image": "../New Images/comedy movies/img4.jpg",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 315,
+        "category": "movies",
+        "name": "Maalamal Weekly",
+        "searchCategory": "movies comedymovies Maalamal Weekly",
+        "image": "../New Images/comedy movies/img5.jfif",
+        "video": "../videos/geographic.mp4"
+      }
+    ],
+    "family_movies": [
+      {
+        "id": 321,
+        "category": "movies",
+        "name": "Om Jay Jagadish",
+        "searchCategory": "movies familymovies Om Jay Jagadish",
+        "image": "../New Images/family movies/img1.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 322,
+        "category": "movies",
+        "name": "Kabhi Khushi Kabhi Gham",
+        "searchCategory": "movies familymovies Kabhi Khushi Kabhi Gham",
+        "image": "../New Images/family movies/img2.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 323,
+        "category": "movies",
+        "name": "Hum Saath Saath Hai",
+        "searchCategory": "movies familymovies Hum Saath Saath Hai",
+        "image": "../New Images/family movies/img3.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 324,
+        "category": "movies",
+        "name": "Baghban",
+        "searchCategory": "movies familymovies Baghban",
+        "image": "../New Images/family movies/img4.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 325,
+        "category": "movies",
+        "name": "Hum Aapke Hai Koun",
+        "searchCategory": "movies familymovies Hum Aapke Hai Koun",
+        "image": "../New Images/family movies/img5.jfif",
+        "video": "../videos/geographic.mp4"
+      }
+    ],
+    "action_movies": [
+      {
+        "id": 331,
+        "category": "movies",
+        "name": "Bhuj",
+        "searchCategory": "movies actionmovies Bhuj",
+        "image": "../New Images/action movies/img1.jfif",
+        "video": "../videos/geographic.mp4",
+        "description": "Bhuj: The Pride of India is a 2021 Indian Hindi-language war film directed by Abhishek Dudhaiya. Set during the Indo-Pakistani War of 1971"
+      },
+      {
+        "id": 332,
+        "category": "movies",
+        "name": "Singham",
+        "searchCategory": "movies actionmovies Singham",
+        "image": "../New Images/action movies/img2.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 333,
+        "category": "movies",
+        "name": "Baaghi",
+        "searchCategory": "movies actionmovies Baaghi",
+        "image": "../New Images/action movies/img3.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 334,
+        "category": "movies",
+        "name": "Dabangg 2",
+        "searchCategory": "movies actionmovies Dabangg 2",
+        "image": "../New Images/action movies/img4.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 335,
+        "category": "movies",
+        "name": "Khuda Haafiz",
+        "searchCategory": "movies actionmovies Khuda Haafiz",
+        "image": "../New Images/action movies/img5.jfif",
+        "video": "../videos/geographic.mp4"
+      }
+    ],
+    "biopic_movies": [
+      {
+        "id": 341,
+        "category": "movies",
+        "name": "M.S.Dhoni",
+        "searchCategory": "movies biopicmovies M.S.Dhoni",
+        "image": "../New Images/biopic movies/img1.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 342,
+        "category": "movies",
+        "name": "Neerja",
+        "searchCategory": "movies biopicmovies Neerja",
+        "image": "../New Images/biopic movies/img2.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 343,
+        "category": "movies",
+        "name": "83",
+        "searchCategory": "movies biopicmovies 83",
+        "image": "../New Images/biopic movies/img3.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 344,
+        "category": "movies",
+        "name": "Chhapaak",
+        "searchCategory": "movies biopicmovies Chhapaak",
+        "image": "../New Images/biopic movies/img4.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 345,
+        "category": "movies",
+        "name": "Shershaah",
+        "searchCategory": "movies biopicmovies Shershaah",
+        "image": "../New Images/biopic movies/img5.jfif",
+        "video": "../videos/geographic.mp4"
+      }
+    ],
+    "crime_movies": [
+      {
+        "id": 351,
+        "category": "movies",
+        "name": "Cadaver",
+        "searchCategory": "movies crimemovies Cadaver",
+        "image": "../New Images/crime movies/img1.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 352,
+        "category": "movies",
+        "name": "RAID",
+        "searchCategory": "movies crimemovies RAID",
+        "image": "../New Images/crime movies/img2.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 353,
+        "category": "movies",
+        "name": "Death on the Nile",
+        "searchCategory": "movies crimemovies Death on the Nile",
+        "image": "../New Images/crime movies/img3.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 354,
+        "category": "movies",
+        "name": "Elaan",
+        "searchCategory": "movies crimemovies Elaan",
+        "image": "../New Images/crime movies/img4.jfif",
+        "video": "../videos/geographic.mp4"
+      },
+      {
+        "id": 355,
+        "category": "movies",
+        "name": "Jaane Jaan",
+        "searchCategory": "movies crimemovies Jaane Jaan",
+        "image": "../New Images/crime movies/img5.jfif",
+        "video": "../videos/geographic.mp4"
+      }
+    ]
+  },
+  "rating": [
+    {
+      "user_id": 1,
+      "show_id": 312,
+      "show_name": "Golmaal Again!!",
+      "myrating": 3,
+      "id": 1
+    },
+    {
+      "user_id": 1,
+      "show_id": 211,
+      "show_name": "Anupamaa",
+      "myrating": 4,
+      "id": 2
+    },
+    {
+      "user_id": 1,
+      "show_id": 311,
+      "show_name": "Total Dhamaal",
+      "myrating": 4,
+      "id": 3
+    },
+    {
+      "user_id": 1,
+      "show_id": 315,
+      "show_name": "Maalamal Weekly",
+      "myrating": 5,
+      "id": 4
+    },
+    {
+      "user_id": 1,
+      "show_id": 212,
+      "show_name": "Ghum Hai Kisikey Pyaar Mein",
+      "myrating": 5,
+      "id": 5
+    },
+    {
+      "user_id": 1,
+      "show_id": 214,
+      "show_name": "Kasturi",
+      "myrating": 2,
+      "id": 6
+    },
+    {
+      "user_id": "2",
+      "show_id": 211,
+      "show_name": "Anupama",
+      "myrating": 5,
+      "id": 7
+    }
+  ],
+  "user_table": [
+    {
+      "id": 1,
+      "first_name": "Purvansha",
+      "last_name": "Annapurne",
+      "profile_image": "data:image/jpeg;base64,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",
+      "bio": "heelonpurva",
+      "phone": "9425638745",
+      "email": "purvansha@123"
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PopCorn Movies</title>
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../CSS/tvshow_player.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <nav class="navbar">
+        <!-- <img src="./images/logo.png" class=" brand-logo" alt="disney+logo"> -->
+        <p>PopCorn Movies</p>
+        <ul class="nav-links">
+            <li class="nav-items"><a href="">TV Shows</a></li>
+            <li class="nav-items"><a href="">Movies</a></li>
+            <li class="nav-items"><a href="">Music</a></li>
+        </ul>
+
+        <div class="right-container">
+            <input type="text" id="searchInput" class="search-box" placeholder="search">
+            <button class="Subscribe">Search</button>
+            <a href="#" class="login-btn">Logout</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="image-container" class="img-container">
+            <!-- <img src="../New Images/play_audio.png" alt=""> -->
+            <!-- <img src="../New Images/action movies/img1.jfif" class="card-image" alt=""> -->
+            <!-- <Video src="../videos/disney.mp4" muted autoplay loop class="card-video"></Video> -->
+            <!-- <button id="play-btn">Play</button> -->
+        </div>
+
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2 id="modal-title">Movie Title</h2>
+                <div class="video-container">
+                    <video id="modal-video" class="video-js vjs-theme-city vjs-big-play-centered" controls>
+                        <!-- <source type="video/mp4" /> -->
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <div class="desc-container">
+            
+            <div class="desc-container1">
+                <p style="font-size: x-large;" id="desc-container-title"></p>
+                <p id="desc-container-desc"></p>
+            </div>
+
+            <div class="input-container">
+                <button class="btn btn-primary">Add to wishlist</button>
+                <div class="rating-container">
+                    <div class="stars" data-rating="0">
+                        <span class="star" data-value="1">&#9733;</span>
+                        <span class="star" data-value="2">&#9733;</span>
+                        <span class="star" data-value="3">&#9733;</span>
+                        <span class="star" data-value="4">&#9733;</span>
+                        <span class="star" data-value="5">&#9733;</span>
+                    </div>
+                    <p id="message"></p>
+                </div>
+            </div>
+        </div>
+
+        <p class="episode-title">Episodes</p>
+        <div class="episodes"></div>
+    </div>
+
+    <!-- <script src="../JS/script.js" async></script> -->
+    <script src="../JS/tvshow_player.js"></script>
+    <script>
+        function closeModal() {
+            $("#modal").fadeOut();
+        }
+    </script>
+</body>
+
+</html>

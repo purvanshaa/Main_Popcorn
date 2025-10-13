@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+
+    <script src="./Js/plugins.js"></script>
+
+    <style>
+        body {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(./images/images/OIP.jfif);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-size: cover;
+        }
+        .card {
+            background-color: rgba(0, 0, 0, 0.899);
+            border-radius: 5px;
+            width: 500px;
+        }
+        .error {
+            color: rgb(248, 100, 100);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fs-5">
+        <div class="card p-4 w-65">
+            <div class="card-header text-center text-white">
+                <h2 >Sign Up</h2>
+            </div>
+            <form id="registrationForm">
+                <div class="mb-2 fs-6 text-white">
+                    <label for="fname" class="form-label">Full Name</label>
+                    <input type="text" class="form-control" id="fname" placeholder="Enter your full name" required>
+                    <span class="error fs-6" id="fnameError"></span>
+                </div>
+                <div class="mb-2 fs-6 text-white">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" placeholder="Enter your password">
+                    <span class="error fs-6" id="passError"></span>
+                </div>
+                <div class="mb-2 fs-6 text-white">
+                    <label for="cpassword" class="form-label">Confirm Password</label>
+                    <input type="password" class="form-control" id="cpassword" placeholder="Enter same password">
+                    <span class="error fs-6" id="notSameError"></span>
+                </div>
+
+                <div class="mb-2 fs-6 text-white">
+                    <label for="mobile" class="form-label">Mobile Number</label>
+                    <input type="number" class="form-control" id="mobile" placeholder="Enter your mobile number">
+                    <span class="error fs-6" id="mobileError"></span>
+                </div>
+                <div class="mb-2 fs-6 text-white">
+                    <label for="email" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                    <span class="error fs-6" id="emailError"></span>
+                </div>
+                <div class="my-3">
+                    <button type="submit" class="btn btn-danger w-100">Submit</button>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+
+    <script src="./Js/register.js"></script>
+
+</body>
+
+</html>

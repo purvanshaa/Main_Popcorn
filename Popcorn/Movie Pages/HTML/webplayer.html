@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Player</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/video.js/dist/video-js.css"
+    />
+    <link
+      href="https://unpkg.com/@videojs/themes@1/dist/city/index.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        font-family: "Arial", sans-serif;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background-color: #f4f4f4;
+      }
+      .movie-card {
+        position: relative;
+        width: 300px;
+        height: 450px;
+        background-size: cover;
+        background-position: center;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s ease-in-out;
+        
+      }
+
+      .movie-card:hover {
+        transform: scale(1.1);
+      }
+
+      .overlay {
+        position: absolute;
+        bottom: -100%;
+        left: 0;
+        width: 100%;
+        background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.925));
+        padding: 150px 10px 20px 10px;
+        box-sizing: border-box;
+        color: #fff;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        transition: bottom 0.3s ease-in-out;
+        cursor: pointer;
+      }
+
+      .movie-card:hover .overlay {
+        bottom: 0;
+      }
+
+      .movie-title {
+        font-size: 1.8rem;
+        margin-bottom: 5px;
+        font-weight: bold;
+      }
+
+      .release-year {
+        font-size: 0.9rem;
+      }
+
+      /* Modal Styles */
+      .modal {
+        display: none;
+        position: fixed;
+        z-index: 1;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        overflow: auto;
+        background-color: rgba(0, 0, 0, 0.7);
+      }
+      
+      .modal-content {
+        position: relative;
+        margin: 5% auto;
+        padding: 20px;
+        width: 70%;
+        background-color: #000;
+        color: white;
+        /* box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); */
+        border-radius: 20px;
+      }
+
+      .close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 20px;
+        color: white;
+        cursor: pointer;
+      }
+
+      .video-container {
+        position: relative;
+        padding-bottom: 56.25%;
+        padding-top: 30px;
+        height: 0;
+        overflow: hidden;
+      }
+
+      .video-js {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        border-radius: 8px; /* Added border-radius */
+      }
+
+      .modal-info {
+        margin-top: 20px;
+      }
+
+      .modal-info h3 {
+        font-size: 1.5rem;
+        margin-bottom: 10px;
+        font-weight: bold;
+      }
+
+      .modal-info p {
+        font-size: 1rem;
+        margin-bottom: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div
+      class="movie-card"
+      style="
+        background-image: url('../images/geographic.PNG');
+      "
+    >
+      <div
+        class="overlay"
+        onclick="openModal('Inception', '2023', '../videos/geographic.mp4')"
+      >
+        <div class="movie-title">Inception</div>
+        <div class="release-year">2023</div>
+      </div>
+    </div>
+
+    <div id="modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <h2 id="modal-title">Movie Title</h2>
+        <div class="video-container">
+          <video
+            id="modal-video"
+            class="video-js vjs-theme-city vjs-big-play-centered"
+            controls
+          >
+            <source src="../videos/geographic.mp4" type="video/mp4" />
+          </video>
+        </div>
+        <div class="modal-info">
+          <h3>Details</h3>
+          <p>Year: <span id="modal-year">2023</span></p>
+          <p>Director: <span id="modal-director">Director Name</span></p>
+          <p>Actors: <span id="modal-actors">Actor 1, Actor 2</span></p>
+          <!-- Add more details as needed -->
+        </div>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+    <script src="https://unpkg.com/video.js/dist/video.js"></script>
+    <script>
+      // Initialize video.js
+      var player = videojs("modal-video");
+
+      function openModal(title, year, videoURL) {
+        $("#modal-title").text(title);
+        $("#modal-year").text(year);
+        // Set other details as needed
+        $("#modal-video source").attr("src", videoURL);
+        player.src(videoURL); // Set the video source using video.js
+        player.load(); // Load the new video source
+        $("#modal").fadeIn();
+      }
+
+      function closeModal() {
+        $("#modal").fadeOut();
+        player.pause(); // Pause the video using video.js
+      }
+
+      // Close modal when clicking outside of it
+      $(window).click(function (e) {
+        if (e.target.id === "modal") {
+          closeModal();
+        }
+      });
+    </script>
+  </body>
+</html>

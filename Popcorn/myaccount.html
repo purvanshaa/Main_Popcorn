@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Profile</title>
+    <script src="./Js/plugins.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+    <style>
+        body {
+            background: #122132;
+        }
+
+        p {
+            color: white;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 80px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding: 0 4%;
+            background: #0c111b;
+            z-index: 1;
+            display: flex;
+            align-items: center;
+            font-size: 17px;
+        }
+
+        .brand-logo {
+            height: 70px;
+        }
+
+
+        .nav-links {
+            margin: 10px;
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-items a {
+            text-decoration: none;
+            margin-left: 20px;
+            text-transform: capitalize;
+            color: #fff;
+            opacity: 0.9;
+        }
+
+        .container {
+            background-color: rgba(0, 0, 0, 0);
+        }
+
+        .sign-user_card {
+            background-color: rgba(37, 66, 129, 0.3);
+            width: 400px;
+            height: 350px;
+            margin-top: 250px;
+            margin-left: 250px;
+            border-radius: 20px;
+            padding: 50px;
+            padding-left: 10px;
+        }
+
+        .small-text {
+            font-size: 13px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <p>PopCorn Movies</p>
+        <ul class="nav-links">
+            <li class="nav-items"><a href="home.html">Home</a></li>
+            <li class="nav-items"><a href="Movie Pages/HTML/TvShows.html">TV</a></li>
+            <li class="nav-items"><a href="Movie Pages/HTML/Movies.html">Movie</a></li>
+            <li class="nav-items"><a href="Music player/song.html">songs</a></li>
+        </ul>
+    </nav>
+
+    <section class="m-profile manage-p">
+        <div class="container h-100">
+            <div class="row align-items-center justify-content-center h-100">
+                <div class="col-lg-10">
+                    <div class="sign-user_card">
+                        <div class="row">
+                            <div class="col-lg-2 ">
+                                <div class="upload_profile d-inline-block" id="profileContainer">
+                                </div>
+                            </div>
+
+                            <div class="col-lg-10 device-margin">
+                                <div class="profile-from">
+                                    <h4 class="mb-1 text-white" style="
+                                    text-align: center;
+                                    padding-bottom: 2rem;
+                                ">Manage Profile</h4>
+                                    <form class="mt-7" id="profile">
+                                        <div class="form-group bg-white" id="details">
+                                            <label>Your Name</label><br>
+                                        </div>
+                                        <br>
+                                        <div class="d-flex">
+                                            <button type="submit" class="btn-danger w-100"> Save </button>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./JS/myaccount.js"></script>
+</body>
+
+</html>
